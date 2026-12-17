@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Animated bars showing each feature's correlation with the GLD price">
+<defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1d3a"/><stop offset="0.55" stop-color="#1b0f3a"/><stop offset="1" stop-color="#06121f"/></linearGradient><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="320" rx="22" fill="url(#g3)"/>
+<text x="40" y="44" font-family="'Courier New', Courier, monospace" font-size="22" font-weight="700" fill="#ffd23f">CORRELATION WITH GLD</text>
+<text x="40" y="62" font-family="'Courier New', Courier, monospace" font-size="14" fill="#9fb0d0">each input vs the gold price (from the notebook)</text>
+<line x1="620" y1="84" x2="620" y2="292" stroke="#5a6fa0" stroke-width="2"/>
+<text x="40" y="114" font-family="'Courier New', Courier, monospace" font-size="16" fill="#fff4d6">SLV  (silver)</text>
+<rect x="620" y="92" width="0" height="32" rx="8" fill="#ffd23f"><animate attributeName="width" values="0;450.8;450.8" keyTimes="0;0.25;1" dur="7s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="1080.8" y="114" font-family="'Courier New', Courier, monospace" font-size="17" font-weight="700" fill="#fff">+0.87</text>
+<text x="40" y="166" font-family="'Courier New', Courier, monospace" font-size="16" fill="#fff4d6">SPX  (S&amp;P 500)</text>
+<rect x="620" y="144" width="0" height="32" rx="8" fill="#00e5c3"><animate attributeName="width" values="0;25.5;25.5" keyTimes="0;0.25;1" dur="7s" begin="0.15s" repeatCount="indefinite"/></rect>
+<text x="655.5" y="166" font-family="'Courier New', Courier, monospace" font-size="17" font-weight="700" fill="#fff">+0.05</text>
+<text x="40" y="218" font-family="'Courier New', Courier, monospace" font-size="16" fill="#fff4d6">EUR/USD</text>
+<rect x="620" y="196" width="0" height="32" rx="8" fill="#38bdf8"><animate attributeName="width" values="0;12.5;12.5" keyTimes="0;0.25;1" dur="7s" begin="0.30s" repeatCount="indefinite"/><animate attributeName="x" values="620;607.5;607.5" keyTimes="0;0.25;1" dur="7s" begin="0.30s" repeatCount="indefinite"/></rect>
+<text x="545.5" y="218" font-family="'Courier New', Courier, monospace" font-size="17" font-weight="700" fill="#fff">-0.02</text>
+<text x="40" y="270" font-family="'Courier New', Courier, monospace" font-size="16" fill="#fff4d6">USO  (oil)</text>
+<rect x="620" y="248" width="0" height="32" rx="8" fill="#ff3d8b"><animate attributeName="width" values="0;96.7;96.7" keyTimes="0;0.25;1" dur="7s" begin="0.45s" repeatCount="indefinite"/><animate attributeName="x" values="620;523.3;523.3" keyTimes="0;0.25;1" dur="7s" begin="0.45s" repeatCount="indefinite"/></rect>
+<text x="461.3" y="270" font-family="'Courier New', Courier, monospace" font-size="17" font-weight="700" fill="#fff">-0.19</text>
+<text x="40" y="310" font-family="'Courier New', Courier, monospace" font-size="13" fill="#9fb0d0">Silver moves closest with gold; the other three are weak on their own.</text>
+</svg>
